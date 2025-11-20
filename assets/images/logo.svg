@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 100">
+  <style>
+    .logo-text { 
+      font-family: 'Arial', sans-serif; 
+      font-weight: 700; 
+      letter-spacing: 1px;
+    }
+    @keyframes pulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.8; }
+    }
+    .coral-element {
+      fill: #ff7f50;
+      animation: pulse 3s infinite ease-in-out;
+    }
+    .teal-element {
+      fill: #20b2aa;
+    }
+  </style>
+  
+  <!-- Enhanced Logo Shape with Animation -->
+  <path d="M40 20 L60 20 L60 80 L40 80 Z" class="coral-element"/>
+  <path d="M65 20 L85 20 L85 80 L65 80 Z" class="teal-element"/>
+  <circle cx="50" cy="50" r="5" fill="#f8f9fa"/>
+  
+  <!-- Logo Text -->
+  <text x="95" y="60" class="logo-text" fill="#f8f9fa" font-size="32">CreativeForge</text>
+</svg> 
